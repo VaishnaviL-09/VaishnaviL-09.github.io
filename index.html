@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vaishnavi | Personal Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0a0a12;
+    color: #f5f5f5;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #0a0a12;
+    border-bottom: 1px solid #252536;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #b49aff;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #b49aff;
+}
+
+/* HOME */
+
+.hero {
+    min-height: 90vh;
+    padding: 100px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: radial-gradient(circle at 80% 30%, #292044, #0a0a12 60%);
+}
+
+.intro {
+    color: #b49aff;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(42px, 7vw, 75px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: #b49aff;
+}
+
+.hero h2 {
+    font-size: 23px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    color: #aaaabe;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #9b7aff;
+    color: #100c1d;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    width: fit-content;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    background: #c0aaff;
+}
+
+/* GENERAL SECTIONS */
+
+section:not(.hero) {
+    padding: 85px 10%;
+}
+
+.title {
+    font-size: 34px;
+    margin-bottom: 35px;
+}
+
+.title span {
+    color: #b49aff;
+}
+
+.description {
+    color: #aaaabe;
+    max-width: 850px;
+    line-height: 2;
+}
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #141421;
+    padding: 28px;
+    border: 1px solid #29283b;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #9b7aff;
+}
+
+.card h3 {
+    color: #c2adff;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #aaaabe;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.label {
+    color: #b49aff;
+    font-size: 12px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* GOALS */
+
+.goal {
+    border-left: 3px solid #9b7aff;
+    padding: 18px 22px;
+    margin-bottom: 20px;
+    background: #141421;
+    color: #aaaabe;
+    border-radius: 0 8px 8px 0;
+}
+
+/* CONTACT */
+
+.contact-text {
+    color: #aaaabe;
+    margin-bottom: 25px;
+    line-height: 1.9;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #252536;
+    color: #77778b;
+    font-size: 13px;
+}
+
+/* MOBILE */
+
+@media(max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    section:not(.hero) {
+        padding: 65px 7%;
+    }
+
+    .hero {
+        padding: 80px 7%;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+
+    <div class="logo">Vaishnavi.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#goals">Goals</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+    <div class="intro">
+        WELCOME TO MY PERSONAL PORTFOLIO
+    </div>
+
+    <h1>
+        Hi, I'm <span>Vaishnavi</span>
+    </h1>
+
+    <h2>
+        MCA Student | Aspiring Software Developer
+    </h2>
+
+    <p>
+        A curious mind, a beginner in code, and an aspiring
+        software developer. Currently exploring the world of
+        technology, learning new concepts, and building my
+        journey one step at a time.
+    </p>
+
+    <a href="#about" class="btn">
+        Discover My Journey ↗
+    </a>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <h2 class="title">
+        About <span>Me</span>
+    </h2>
+
+    <p class="description">
+
+        Hi, I'm Vaishnavi!
+
+        I'm currently pursuing my Master of Computer Applications
+        (MCA), in my first semester, after completing my Bachelor
+        of Computer Applications (BCA).
+
+        I'm someone who enjoys learning, exploring new things,
+        and discovering opportunities to grow. As I begin my
+        journey into the world of technology, I'm looking forward
+        to developing new skills, gaining practical knowledge,
+        and turning my curiosity into something meaningful.
+
+        Beyond academics, I'm also a home baker who enjoys
+        creativity and the joy of making something from scratch.
+        Balancing my studies with my personal interests has been
+        a journey of learning, patience, and growth.
+
+        I believe every new beginning brings an opportunity
+        to become better. This portfolio is a reflection of
+        who I am today and who I'm working towards becoming.
+
+        Still learning, still growing, and just getting started.
+
+    </p>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+    <h2 class="title">
+        My <span>Education</span>
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <span class="label">
+                CURRENTLY PURSUING
+            </span>
+
+            <h3>
+                Master of Computer Applications
+            </h3>
+
+            <p>
+                MCA | First Semester
+                <br><br>
+                Currently expanding my knowledge in
+                computer science and exploring new
+                areas of technology.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <span class="label">
+                COMPLETED
+            </span>
+
+            <h3>
+                Bachelor of Computer Applications
+            </h3>
+
+            <p>
+                BCA Graduate
+                <br><br>
+                My undergraduate journey introduced me
+                to computer applications and laid the
+                foundation for my further studies.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <h2 class="title">
+        Skills & <span>Knowledge</span>
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <span class="label">
+                PREVIOUSLY LEARNED
+            </span>
+
+            <h3>
+                Data Analytics
+            </h3>
+
+            <p>
+                Previously learned data analytics concepts
+                and exploring how data can be used to
+                understand information and gain insights.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <span class="label">
+                CURRENTLY LEARNING
+            </span>
+
+            <h3>
+                Programming
+            </h3>
+
+            <p>
+                Beginning my programming journey,
+                developing logical thinking, and
+                understanding how code works.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <span class="label">
+                CURRENTLY LEARNING
+            </span>
+
+            <h3>
+                Database Management
+            </h3>
+
+            <p>
+                Exploring database concepts, data
+                organization, and database management
+                systems as part of my MCA.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <span class="label">
+                EXPLORING
+            </span>
+
+            <h3>
+                Web Development
+            </h3>
+
+            <p>
+                Interested in learning how websites
+                are designed, developed, and made
+                interactive.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <h2 class="title">
+        Ideas & <span>Projects</span>
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <span class="label">
+                ACADEMIC PROJECT IDEA
+            </span>
+
+            <h3>
+                AI-Based Plant Care Automation
+            </h3>
+
+            <p>
+                Exploring an intelligent system that
+                monitors plant conditions and helps
+                automate watering and plant care
+                based on plant requirements.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <span class="label">
+                ACADEMIC PROJECT IDEA
+            </span>
+
+            <h3>
+                Smart College Parking System
+            </h3>
+
+            <p>
+                Exploring a digital parking management
+                concept with student verification,
+                parking slot management, and booking
+                facilities.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GOALS -->
+
+<section id="goals">
+
+    <h2 class="title">
+        My <span>Goals</span>
+    </h2>
+
+    <div class="goal">
+        Build a strong foundation in computer science
+        and technology.
+    </div>
+
+    <div class="goal">
+        Learn programming and develop practical
+        technical skills.
+    </div>
+
+    <div class="goal">
+        Explore new technologies and work on
+        interesting projects.
+    </div>
+
+    <div class="goal">
+        Grow into a confident and capable
+        software developer.
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <h2 class="title">
+        Let's <span>Connect</span>
+    </h2>
+
+    <p class="contact-text">
+        I'm always open to learning, connecting,
+        and exploring new ideas.
+        <br>
+        Feel free to visit my GitHub profile.
+    </p>
+
+    <a href="https://github.com/Vaishnavil-09"
+       target="_blank"
+       class="btn">
+       My GitHub Profile ↗
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    © 2026 Vaishnavi | Personal Portfolio
+
+    <br><br>
+
+    Learning today. Building tomorrow.
+
+</footer>
+
+</body>
+</html>
